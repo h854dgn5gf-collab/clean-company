@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мʼякий Дім — клінінг Київ та область</title>
+  <meta name="description" content="Мʼякий Дім — клінінг у Києві та області. Хімчистка, миття вікон, бруківка, дах, післяремонтне прибирання. Ветеранський бізнес.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav>
+    <div class="logo">Мʼякий Дім</div>
+    <div class="nav-links">
+      <a href="#services">Послуги</a>
+      <a href="#works">Фото робіт</a>
+      <a href="#reviews">Відгуки</a>
+      <a href="#request">Заявка</a>
+    </div>
+    <a class="phone" href="tel:+380639000607">063 900 06 07</a>
+  </nav>
+
+  <div class="hero-content">
+    <div class="hero-text">
+      <p class="badge">Ветеранський бізнес • Київ та область</p>
+      <h1>Професійний клінінг для дому, офісу та території</h1>
+      <p>
+        Хімчистка меблів, миття вікон, прибирання після ремонту,
+        очищення бруківки, дахів та фасадів.
+      </p>
+      <div class="buttons">
+        <a href="#request" class="btn">Залишити заявку</a>
+        <a href="https://t.me/myakyy_dim" class="btn outline" target="_blank">Telegram</a>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <img src="assets/hero-team.png" alt="Мʼякий Дім клінінг">
+    </div>
+  </div>
+</header>
+
+<section class="about">
+  <p class="small-title">Про нас</p>
+  <h2>Ми прибираємо так, щоб результат було видно одразу</h2>
+  <p>
+    «Мʼякий Дім» — це клінінг у Києві та області.
+    Працюємо з квартирами, будинками, офісами, дворами та комерційними обʼєктами.
+    Приїжджаємо зі своїм обладнанням, хімією та інвентарем.
+  </p>
+</section>
+
+<section id="services" class="services">
+  <p class="small-title">Послуги</p>
+  <h2>Що ми робимо</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Хімчистка меблів</h3>
+      <p>Дивани, крісла, матраци, стільці, мʼякі куточки.</p>
+    </div>
+
+    <div class="card">
+      <h3>Миття вікон</h3>
+      <p>Квартири, будинки, офіси, балкони, вітрини.</p>
+    </div>
+
+    <div class="card">
+      <h3>Після ремонту</h3>
+      <p>Будівельний пил, плитка, підлога, скло, санвузли.</p>
+    </div>
+
+    <div class="card">
+      <h3>Очищення бруківки</h3>
+      <p>Мийка високим тиском дворів, доріжок, терас.</p>
+    </div>
+
+    <div class="card">
+      <h3>Дахи та фасади</h3>
+      <p>Очищення зовнішніх поверхонь, навісів, покрівлі.</p>
+    </div>
+
+    <div class="card">
+      <h3>Регулярний клінінг</h3>
+      <p>Підтримуюче прибирання квартир, офісів і будинків.</p>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+  <p class="small-title">Як працюємо</p>
+  <h2>4 прості кроки</h2>
+
+  <div class="grid four">
+    <div class="card">
+      <b>01</b>
+      <h3>Заявка</h3>
+      <p>Ви залишаєте номер або пишете в Telegram.</p>
+    </div>
+
+    <div class="card">
+      <b>02</b>
+      <h3>Оцінка</h3>
+      <p>Уточнюємо обсяг робіт, адресу та зручний час.</p>
+    </div>
+
+    <div class="card">
+      <b>03</b>
+      <h3>Виїзд</h3>
+      <p>Приїжджаємо з обладнанням і хімією.</p>
+    </div>
+
+    <div class="card">
+      <b>04</b>
+      <h3>Результат</h3>
+      <p>Показуємо виконану роботу і приймаємо оплату.</p>
+    </div>
+  </div>
+</section>
+
+<section id="works" class="works">
+  <p class="small-title">Фото робіт</p>
+  <h2>Живі кадри з виїздів</h2>
+
+  <div class="gallery">
+    <img src="assets/team-work.png" alt="Команда на виїзді">
+    <img src="assets/window-cleaning.png" alt="Миття вікон">
+    <img src="assets/pressure-washing.png" alt="Очищення бруківки">
+    <img src="assets/sofa-cleaning.png" alt="Хімчистка дивану">
+  </div>
+</section>
+
+<section class="why">
+  <h2>Чому обирають нас</h2>
+
+  <div class="why-list">
+    <p>✅ Ветеранський бізнес</p>
+    <p>✅ Київ та область</p>
+    <p>✅ Своя техніка та хімія</p>
+    <p>✅ Чесна оцінка до початку робіт</p>
+    <p>✅ Можна скинути фото для попередньої ціни</p>
+  </div>
+</section>
+
+<section id="reviews" class="reviews">
+  <p class="small-title">Відгуки</p>
+  <h2>Що кажуть клієнти</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Олена, Київ</h3>
+      <p>Замовляли хімчистку дивану. Результат дуже помітний, запах прибрали.</p>
+    </div>
+
+    <div class="card">
+      <h3>Андрій, Бровари</h3>
+      <p>Після ремонту було багато пилу. Все відмили, особливо вікна і плитку.</p>
+    </div>
+
+    <div class="card">
+      <h3>Марина, Ірпінь</h3>
+      <p>Бруківка біля будинку стала виглядати набагато краще.</p>
+    </div>
+  </div>
+</section>
+
+<section id="request" class="request">
+  <div>
+    <p class="small-title">Заявка</p>
+    <h2>Залиште заявку — ми звʼяжемося з вами</h2>
+    <p>
+      Форма готова під майбутню інтеграцію з Telegram.
+      Після підключення бота заявки будуть приходити власнику в Telegram.
+    </p>
+  </div>
+
+  <form id="leadForm">
+    <input type="text" name="name" placeholder="Ваше імʼя" required>
+    <input type="tel" name="phone" placeholder="Ваш телефон" required>
+
+    <select name="service">
+      <option>Хімчистка меблів</option>
+      <option>Миття вікон</option>
+      <option>Після ремонту</option>
+      <option>Бруківка / двір</option>
+      <option>Дах / фасад</option>
+      <option>Інше</option>
+    </select>
+
+    <textarea name="message" placeholder="Що потрібно зробити?"></textarea>
+
+    <button type="submit">Відправити заявку</button>
+
+    <p id="formNote">
+      Або телефонуйте:
+      <a href="tel:+380639000607">063 900 06 07</a>
+    </p>
+  </form>
+</section>
+
+<footer>
+  <div>
+    <h3>Мʼякий Дім</h3>
+    <p>Клінінг • Київ та область • Ветеранський бізнес</p>
+  </div>
+
+  <div>
+    <a href="tel:+380639000607">063 900 06 07</a>
+    <a href="https://t.me/myakyy_dim" target="_blank">@myakyy_dim</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
