@@ -18,10 +18,8 @@ form.addEventListener("submit", async function(event) {
   console.log(text);
 
   /*
-  Сюди потім підключимо Telegram.
-
-  const token = "ТУТ_ТОКЕН_БОТА";
-  const chatId = "ТУТ_CHAT_ID";
+const TELEGRAM_BOT_TOKEN = "8756842363:AAFDLnqZHlHjdQytzQ2vu9tSFbLi9lZa-fo";
+const TELEGRAM_CHAT_ID = "7177973275";
 
   await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: "POST",
